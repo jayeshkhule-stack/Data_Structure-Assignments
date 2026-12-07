@@ -1,0 +1,11 @@
+// Different ways to declare and initialize variables
+#include <iostream>
+using namespace std;
+int main() {
+    int a = 10;        // copy initialization
+    int b(20);         // direct initialization
+    int c{30};         // list initialization
+    int d; d = 40;     // declare first, assign later
+    cout << a << " " << b << " " << c << " " << d << endl;
+    return 0;
+}
